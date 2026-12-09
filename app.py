@@ -4,7 +4,7 @@ from datetime import date
 st.title("Streamlit практикалық жұмыс")
 
 tab1, tab2, tab3, tab4, tab5 = st.tabs([
-    "1. Жеке мәлімет парағы",
+    "1. Жеке ақпарат",
     "2. Жас есептегіш",
     "3. Температура",
     "4. Баға калькуляторы",
@@ -14,7 +14,7 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs([
 # 1-тапсырма. Жеке ақпарат парағы
 with tab1:
     st.header("Жеке ақпарат парағы")
-    name = st.text_input("Аты-жөніңі", key="name")
+    name = st.text_input("Аты-жөніңіз", key="name")
     group = st.text_input("Оқу тобы", key="group")
     major = st.text_input("Мамандығы", key="major")
 

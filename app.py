@@ -14,7 +14,7 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs([
 # 1-тапсырма. Жеке ақпарат парағы
 with tab1:
     st.header("Жеке ақпарат парағы")
-    name = st.text_input("Аты-жөніңіз", key="name")
+    name = st.text_input("Аты-жөніңі", key="name")
     group = st.text_input("Оқу тобы", key="group")
     major = st.text_input("Мамандығы", key="major")
 
